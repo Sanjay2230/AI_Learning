@@ -13,5 +13,5 @@ assert is_prime(0) == False
 assert count_vowels("Hello world") == 3
 assert count_vowels("") == 0
 low, high, avg = min_max_avg([72,85,90,65,88])
-print(low, high, avg)
+print(low, high, f"{avg:.f}")
 print("All tests passed")

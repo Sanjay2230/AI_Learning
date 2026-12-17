@@ -20,4 +20,16 @@ def count_vowels(text):
     return count
 
 def min_max_avg(numbers):
-    return min(numbers), max(numbers), format(sum(numbers) / len(numbers), ".1f")
+    if not numbers:
+        raise ValueError("List cannot be empty")
+    return min(numbers), max(numbers), float(sum(numbers) / len(numbers))
+        
+        
+def ask_int(prompt) -> int:
+    while True:
+        try:
+            value = int(input(prompt))
+            return value
+        except ValueError:
+            print("Please enter number")
+    

@@ -1,0 +1,4 @@
+Learn python
+Build project
+Push to github
+Fetch from github
