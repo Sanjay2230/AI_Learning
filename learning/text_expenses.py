@@ -12,8 +12,9 @@
 # print(a.count, b.count) -> 2,1
 
 
-from AI_Learning.learning.expense_models import Expense
-from AI_Learning.learning.expense_models import ExpenseBook
+from expense_models import Expense
+from expense_models import ExpenseBook
+from storage import save_expenses
 
 filepath = "files/expenses.csv"
 
@@ -23,6 +24,8 @@ expense_book.add(Expense("Tea", category="Beverages", amount=29))
 expense_book.add(Expense("Apple", category="Fruits", amount=26.5))
 expense_book.add(Expense("Boost", category="Beverages", amount=1))
 expense_book.add(Expense("Lays", amount=10))
+
+save_expenses(expense_book = expense_book)
 
 #total
 assert round(expense_book.total(), 2) == 66.50
