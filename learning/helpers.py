@@ -1,4 +1,6 @@
 import math
+from AI_Learning.learning.expense_models import ExpenseBook
+from AI_Learning.learning.expense_models import Expense
 
 #Check prime
 def is_prime(n):
@@ -32,4 +34,5 @@ def ask_int(prompt) -> int:
             return value
         except ValueError:
             print("Please enter number")
-    
+
+

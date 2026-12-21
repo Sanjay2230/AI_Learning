@@ -1,26 +1,26 @@
-# nums = [10, 20, 30, 40, 50]
-# print("nums[1:4] -> 20,30,40,50")
-# print("nums[-2] -> 40")
-# print("nums[::-1] -> 50,40,30,20,10")
+nums = [10, 20, 30, 40, 50]
+print("nums[1:4] -> 20,30,40,50")
+print("nums[-2] -> 40")
+print("nums[::-1] -> 50,40,30,20,10")
 
-# score = [72,85,90,65,88]
-# print("Hihest score:", max(score))
-# print("Lowest score:", min(score))
-# print("Average score:", f"{sum(score)/len(score):.1f}")
-# score.append(95)
-# score.remove(65)
-# print("Sorted score high to low:", sorted(score, reverse=True))
+score = [72,85,90,65,88]
+print("Hihest score:", max(score))
+print("Lowest score:", min(score))
+print("Average score:", f"{sum(score)/len(score):.1f}")
+score.append(95)
+score.remove(65)
+print("Sorted score high to low:", sorted(score, reverse=True))
 
-# count = 5
-# eventCount = 0
-# lesson = []
-# for i in range(count):
-#     value = int(input(f"Enter value: "))
-#     if(value % 2 == 0):
-#         eventCount += 1
-#     lesson.append(value)
+count = 5
+eventCount = 0
+lesson = []
+for i in range(count):
+    value = int(input(f"Enter value: "))
+    if(value % 2 == 0):
+        eventCount += 1
+    lesson.append(value)
 
-# print(f"Number of even values: {eventCount}")
+print(f"Number of even values: {eventCount}")
 
 
 
