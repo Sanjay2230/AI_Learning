@@ -19,11 +19,18 @@ def load_expenses(filename = "expenses.csv"):
                 try:
                     book.add(Expense(row["name"], category=row["category"], amount=float(row["amount"])))
                 except ValueError as e:
-                    print(e)
+                    print(f"Row: {row} -> {e}")
     except FileNotFoundError:
-        print("File was not exists")
+        print(f"File: {filename} was not exists")
     
     return book
+
+def book_header(filename):
+    try:
+        with open(filename) as f:
+            return f.readline().strip()            
+    except FileNotFoundError:
+        print("File not exists")
 
 
     

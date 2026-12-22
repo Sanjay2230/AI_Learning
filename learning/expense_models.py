@@ -5,9 +5,9 @@ class Expense:
     name: str
     def __init__(self, name, amount, category="General"):
         if amount <= 0:
-            raise ValueError(f"Due to invalid amount expense {name} was rejected")
+            raise ValueError(f"For expense {name} amount should be positive")
         if name == "":
-            raise ValueError(f"Due to invalid name expense within category {category}, amount {amount} is rejecteds")
+            raise ValueError("For this expense name was empty")
         self.name = name
         self.category = category
         self.amount = amount
