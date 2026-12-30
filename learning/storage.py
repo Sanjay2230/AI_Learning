@@ -1,6 +1,7 @@
 from expense_models import Expense
 from expense_models import ExpenseBook
 import csv
+import os
 
 
 def save_expenses(expense_book: ExpenseBook, filename = "expenses.csv"):
@@ -31,6 +32,13 @@ def book_header(filename):
             return f.readline().strip()            
     except FileNotFoundError:
         print("File not exists")
+
+def delete_file(filename):
+    if os.path.exists(filename):
+        os.remove(filename)
+        print("File deleted..!")
+    else:
+        print("No file to delete..!")
 
 
     

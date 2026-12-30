@@ -9,7 +9,7 @@ class Expense:
         if name == "":
             raise ValueError("For this expense name was empty")
         self.name = name
-        self.category = category
+        self.category = category if category != "" else "General"
         self.amount = amount
 
     def describe(self):

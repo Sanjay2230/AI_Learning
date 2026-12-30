@@ -1,6 +1,6 @@
 import math
-from AI_Learning.learning.expense_models import ExpenseBook
-from AI_Learning.learning.expense_models import Expense
+from expense_models import ExpenseBook
+from expense_models import Expense
 
 #Check prime
 def is_prime(n):
@@ -34,5 +34,13 @@ def ask_int(prompt) -> int:
             return value
         except ValueError:
             print("Please enter number")
+
+def ask_float(prompt) -> float:
+    while True:
+        try:
+            value = float(input(prompt))
+            return value
+        except ValueError:
+            print("Please enter number in decimal value")
 
 
